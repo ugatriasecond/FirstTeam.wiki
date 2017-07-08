@@ -4,7 +4,7 @@
 
 
 # sqliteの設定
-#### sqlite3 test.db
+#### $ sqlite3 test.db
 #### SQLite version 3.16.0
 Enter ".help" for usage hints.
 #### sqlite> ;
